@@ -1,0 +1,52 @@
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secret credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Private documents
+uploads/
+downloads/
+*.pdf
+*.jpg
+*.jpeg
+*.png
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+*backup*.py
+*.bak
+
+# Temporary update scripts
+update_*.py
+
+# Logs
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+enable_application_approval.py
+utils/test_*.py
